@@ -1,4 +1,4 @@
 # Demo
 This  is Demo repository
 <br>
-Author Vinay Saluja
+Author Vinay Kumar Saluja
